@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+        body{
+            display: flex;
+            justify-content: center;
+            margin-top: 200px;
+        }
+        div{
+            border: 1px solid black;
+            padding: 10px;
+        }
+     .sidebar {
+        float: left;
+     }
+     .content {
+        margin-left: 10px;
+        width: 200px;
+        height: 80px;
+        background-color: red;
+     }
+     @media print {
+        .content{
+            webkit-print-color-adjust: exact;
+            print-color-adjust: exact;
+        }
+     }
+     .btn{
+        display:block;
+     }
+    </style>
+</head>
+
+<body>
+    <div class="sidebar">
+        <p>Sidebar</p>
+        <ul>
+            <li>one</li>
+            <li>two</li>
+            <li>three</li>
+        </ul>
+    </div>
+    <div class="content">
+        <h1>Lorem, ipsum dolor sit amet</h1>
+        <h4>consectetur adipisicing elit</h4>
+</div><br>
+    <button class="btn">print</button>  
+    <script>
+        const button = document.querySelector("button")
+        button.addEventListener("click", function(){
+            window.print()
+        })
+    </script>
+
+</body>
+</html>
